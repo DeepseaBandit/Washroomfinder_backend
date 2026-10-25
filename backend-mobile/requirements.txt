@@ -1,7 +1,9 @@
-   fastapi
-   uvicorn[standard]
-   motor
-   pymongo
-   httpx
-   python-dotenv
-   pydantic
+fastapi
+uvicorn[standard]
+motor
+pymongo
+httpx
+python-dotenv
+pydantic
+cloudinary
+python-multipart
