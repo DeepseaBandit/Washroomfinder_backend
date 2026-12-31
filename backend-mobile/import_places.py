@@ -31,7 +31,7 @@ from datetime import datetime, timezone
 args = [a for a in sys.argv[1:] if not a.startswith("--")]
 DRY_RUN = "--dry-run" in sys.argv
 PRUNE = "--prune" in sys.argv
-PLACES_CSV = args[0] if len(args) > 0 else "toilets_places_cleaned.csv"
+PLACES_CSV = args[0] if len(args) > 0 else "Kolkata_toilet.csv"
 REVIEWS_CSV = args[1] if len(args) > 1 else "toilet_reviews_cleaned.csv"
 
 NA_VALUES = {"", "na", "n/a", "nan", "none", "-", "?"}
